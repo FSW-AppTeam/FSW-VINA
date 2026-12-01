@@ -361,13 +361,9 @@ class PostForm extends Form
 
     public function createAnonymousStudent(): SurveyStudent
     {
-        $survey = Survey::query()
-            ->where('survey_code', 'test1')
-            ->first();
-
-        if (! $survey) {
-            throw new \RuntimeException('Survey with code test1 was not found.');
-        }
+        $survey = Survey::firstOrCreate([
+            'survey_code' => 'test1',
+        ]);
 
         $studentUuid = (string) Str::uuid();
         $student = SurveyStudent::create([

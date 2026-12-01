@@ -25,6 +25,8 @@ class FormStepMultiText extends Component
 
     public $maxEntries = 15;
 
+    public bool $firstRequired = true;
+
     protected $messages = [];
 
     protected $listeners = [
@@ -50,6 +52,19 @@ class FormStepMultiText extends Component
                     if (count($filledValues) < $requiredInputs) {
                         $this->dispatch('set-loading-false')->component(FormButtons::class);
                         $fail($this->messages['input.required']);
+                    }
+
+                    $warningBelowInputs = $this->jsonQuestion->question_options['warning_below_inputs'] ?? null;
+                    if (
+                        count($filledValues) > 0
+                        && $warningBelowInputs !== null
+                        && count($filledValues) < (int) $warningBelowInputs
+                        && $this->firstRequired
+                        && isset($this->jsonQuestion->question_options['error_fewer_text'])
+                    ) {
+                        $this->firstRequired = false;
+                        $this->dispatch('set-loading-false')->component(FormButtons::class);
+                        $fail($this->jsonQuestion->question_options['error_fewer_text']);
                     }
 
                     $duplicateName = null;
@@ -109,6 +124,7 @@ class FormStepMultiText extends Component
 
     public function updatedInput()
     {
+        $this->firstRequired = true;
         $this->resetValidation('input');
         $this->dispatch('set-loading-false');
     }

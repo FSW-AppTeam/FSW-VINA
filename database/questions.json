@@ -321,8 +321,10 @@
             "extra_text": "U mag er maximaal vijf noemen. Als u meer vrienden of kennissen met een migratieachtergrond heeft, noem dan de vijf die het meest belangrijk voor u zijn.<br><br>Als u wilt, mag u ook bijnamen of voorletters geven, als u maar onthoudt over wie het gaat.",
             "error_empty_text": "Vul minimaal één naam in.",
             "error_unique_text": "Naam is al eerder gebruik.",
+            "error_fewer_text": "U mag hier de namen van 5 personen invullen. Weet u zeker dat u door wilt gaan?",
             "available_inputs": 5,
             "mandatory_inputs": 1,
+            "warning_below_inputs": 5,
             "friend_source_migratory_background": true
         }
     },
@@ -529,10 +531,8 @@
         "question_title": "alter",
         "question_content": "Wie van uw netwerk heeft regelmatig contact met de volgende persoon?",
         "question_options": {
-            "extra_text": "Je mag zo veel namen aanklikken als je wil.",
-            "error_text": "Je hebt geen vrienden opgeven!",
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?",
-            "error_one_text": "Je hebt slechts één persoon geselecteerd; je kunt zoveel mensen selecteren als je wilt. Weet je zeker dat je door wilt gaan?",
+            "extra_text": "U mag zo veel namen aanklikken als u wil.",
+            "error_empty_text": "U heeft geen persoon aangeklikt, u mag zo veel personen aanklikken als u wilt. Weet u zeker dat u door wilt gaan?",
             "subjects_source": "migratory_background",
             "answers_order": "migratory_background_first"
         }
@@ -556,21 +556,10 @@
             "error_one_text": "Je hebt slechts één persoon geselecteerd; je kunt zoveel mensen selecteren als je wilt. Weet je zeker dat je door wilt gaan?"
         }
     },
-    {
-        "question_id": 47,
-        "order": 29,
-        "enabled": false,
-        "form_type": "display",
-        "question_type": "text",
-        "question_title": "Info",
-        "question_content": "Nu volgt het laatste gedeelde van deze vragenlijst. ",
-        "question_options": {
-            "extra_text": ""
-        }
-    },
+    
     {
         "question_id": 16,
-        "order": 30,
+        "order": 29,
         "form_type": "select",
         "question_type": "int",
         "question_title": "plezierig",
@@ -588,7 +577,7 @@
     },
     {
         "question_id": 17,
-        "order": 31,
+        "order": 30,
         "form_type": "select",
         "question_type": "int",
         "question_title": "interessant",
@@ -607,7 +596,7 @@
     },
     {
         "question_id": 18,
-        "order": 32,
+        "order": 31,
         "form_type": "select",
         "question_type": "int",
         "question_title": "opnieuw",
@@ -621,6 +610,17 @@
         ],
         "question_options": {
             "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+        }
+    },
+    {
+        "question_id": 47,
+        "order": 32,
+        "form_type": "display",
+        "question_type": "text",
+        "question_title": "Info",
+        "question_content": "Nu volgt het laatste gedeelde van deze vragenlijst. ",
+        "question_options": {
+            "extra_text": ""
         }
     },
     {
@@ -923,8 +923,7 @@
         "question_title": "Comments",
         "question_content": "Dit is het einde van de vragenlijst. Hartelijk bedankt voor uw deelname! <br><br>Heeft u nog opmerkingen over de vragenlijst?",
         "question_options": {
-            "validation_max": 300,
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "validation_max": 300
         }
     },
     {

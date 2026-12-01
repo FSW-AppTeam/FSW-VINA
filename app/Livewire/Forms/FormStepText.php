@@ -39,7 +39,11 @@ class FormStepText extends Component
         $rules = [
             'input' => [
                 function (string $attribute, mixed $value, Closure $fail) {
-                    if ($this->firstRequired && empty($value)) {
+                    if (
+                        $this->firstRequired
+                        && empty($value)
+                        && isset($this->jsonQuestion->question_options['error_empty_text'])
+                    ) {
                         $this->firstRequired = false;
                         $this->dispatch('set-loading-false')->component(FormButtons::class);
                         $fail($this->messages['input.required']);

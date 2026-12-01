@@ -156,8 +156,10 @@
             "extra_text": "Enter the names of your friends or acquaintances with a migratory background.",
             "error_empty_text": "Enter at least one name.",
             "error_unique_text": "This name has already been entered.",
+            "error_fewer_text": "You entered fewer than five names. Are you sure you want to continue?",
             "available_inputs": 5,
             "mandatory_inputs": 1,
+            "warning_below_inputs": 5,
             "friend_source_migratory_background": true
         }
     },
