@@ -42,7 +42,7 @@
         "question_content": "In welk jaar bent u geboren?",
         "question_answer_options": [],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -59,7 +59,7 @@
             {"id": 4, "value": "Anders"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -77,7 +77,7 @@
             {"id": 4, "value": "3 of meer"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -103,7 +103,7 @@
             {"id": 12, "value": "December"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -115,7 +115,7 @@
         "question_title": "Vrouwlijke verzorger",
         "question_content": "Wat is de eerste letter van de voornaam van jouw moeder (of vrouwelijke verzorger)?",
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord gegeven. Weet je zeker dat je door wil gaan?",
+            "error_empty_text": "U heeft geen antwoord gegeven. Weet u zeker dat u door wilt gaan?",
             "validation_max": 1
         }
     },
@@ -134,9 +134,9 @@
             {"id": 6, "value": "Ander land, namelijk: "}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?",
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?",
             "extra_text": "",
-            "error_invalid_option": "Je moet een land invoeren dat in de lijst staat.",
+            "error_invalid_option": "U moet een land invoeren dat in de lijst staat.",
             "question_custom_input_title": "Herkomstland (ander)"
         }
     },
@@ -155,7 +155,7 @@
             {"id": 4, "value": "Weet ik niet"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
 
@@ -176,7 +176,7 @@
             {"id": 7, "value": "WO"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -198,7 +198,7 @@
             {"id": 9, "value": "Anders"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -229,7 +229,7 @@
             {"id": 5, "value": "Helemaal mee eens"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -250,7 +250,7 @@
             {"id": 5, "value": "Helemaal mee eens"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -270,7 +270,7 @@
             {"id": 5, "value": "Helemaal mee eens"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -290,7 +290,7 @@
             {"id": 5, "value": "Alleen als :questionOptions"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
      {
@@ -305,7 +305,7 @@
             {"id": 2, "value": "Nee"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     
@@ -354,9 +354,9 @@
         "question_title": "men",
         "question_content": "Wie van deze personen zijn mannen? Klik op de namen van alle mannen in uw netwerk.",
         "question_options": {
-            "extra_text": "U mag zo veel namen aanklikken als u wil.",
+            "extra_text": "U mag zo veel personen aanklikken als u wilt.",
             "error_empty_text": "U heeft geen persoon aangeklikt, u mag zo veel personen aanklikken als u wilt. Weet u zeker dat u door wilt gaan?",
-            "error_one_text": "Je hebt slechts één persoon geselecteerd; je kunt zoveel mensen selecteren als je wilt. Weet je zeker dat je door wilt gaan?"
+            "error_one_text": "U hebt slechts één persoon geselecteerd; u kunt zoveel mensen selecteren als u wilt. Weet u zeker dat u door wilt gaan?"
             }
     },
     {
@@ -389,9 +389,9 @@
         ],
         "question_options": {
             "extra_text": "Als er meerdere zijn, kies dan het land dat jij het meest belangrijk vindt.",
-            "error_invalid_option": "Je moet een land invoeren dat in de lijst staat.",
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?",
-            "error_one_text": "Je hebt slechts één persoon geselecteerd; je kunt zoveel mensen selecteren als je wilt. Weet je zeker dat je door wilt gaan?", 
+            "error_invalid_option": "U moet een land invoeren dat in de lijst staat.",
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?",
+            "error_one_text": "U hebt slechts één persoon geselecteerd; u kunt zoveel mensen selecteren als u wilt. Weet u zeker dat u door wilt gaan?", 
             "answers_source": "migratory_background"
         }
     },
@@ -410,8 +410,8 @@
             {"id": 5, "value": "Helemaal niet Nederlands"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?",
-            "error_one_text": "Je hebt slechts één persoon geselecteerd; je kunt zoveel mensen selecteren als je wilt. Weet je zeker dat je door wilt gaan?",
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?",
+            "error_one_text": "U hebt slechts één persoon geselecteerd; u kunt zoveel mensen selecteren als u wilt. Weet u zeker dat u door wilt gaan?",
             "answers_source": "migratory_background"
         }
     },
@@ -431,7 +431,7 @@
             {"id": 5, "value": "Helemaal niet :questionOptions"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?", 
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?", 
             "answers_source": "migratory_background",
             "question_content_option": 3
         }
@@ -451,7 +451,7 @@
             {"id": 5, "value": "Bijna alleen vrienden met een migratieachtergrond"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?", 
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?", 
             "answers_source": "migratory_background"
         }
     },
@@ -470,7 +470,7 @@
             {"id": 5, "value": "De arbeidersklasse"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -488,8 +488,8 @@
             {"id": 5, "value": "De arbeidersklasse"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?",
-            "error_one_text": "Je hebt slechts één persoon geselecteerd; je kunt zoveel mensen selecteren als je wilt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?",
+            "error_one_text": "U hebt slechts één persoon geselecteerd; u kunt zoveel mensen selecteren als u wilt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -507,7 +507,7 @@
             {"id": 5, "value": "Immigratie is helemaal geen oorzaak"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
      {
@@ -518,9 +518,9 @@
         "question_title": "vriendenInequal",
         "question_content": "Voor zover u weet, welke van de volgende personen denken dat immigratie een belangrijke oorzaak is voor de toenemende ongelijkheid?",
         "question_options": {
-            "extra_text": "U mag zo veel namen aanklikken als u wil.",
+            "extra_text": "U mag zo veel personen aanklikken als u wilt.",
             "error_empty_text": "U heeft geen persoon aangeklikt, u mag zo veel personen aanklikken als u wilt. Weet u zeker dat u door wilt gaan?",
-            "error_one_text": "Je hebt slechts één persoon geselecteerd; je kunt zoveel mensen selecteren als je wilt. Weet je zeker dat je door wilt gaan?"
+            "error_one_text": "U hebt slechts één persoon geselecteerd; u kunt zoveel mensen selecteren als u wilt. Weet u zeker dat u door wilt gaan?"
             }
     },
     {
@@ -531,7 +531,7 @@
         "question_title": "alter",
         "question_content": "Wie van uw netwerk heeft regelmatig contact met de volgende persoon?",
         "question_options": {
-            "extra_text": "U mag zo veel namen aanklikken als u wil.",
+            "extra_text": "U mag zo veel personen aanklikken als u wilt.",
             "error_empty_text": "U heeft geen persoon aangeklikt, u mag zo veel personen aanklikken als u wilt. Weet u zeker dat u door wilt gaan?",
             "subjects_source": "migratory_background",
             "answers_order": "migratory_background_first"
@@ -552,8 +552,8 @@
             {"id": 5, "value": "Helemaal niet hecht"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?",
-            "error_one_text": "Je hebt slechts één persoon geselecteerd; je kunt zoveel mensen selecteren als je wilt. Weet je zeker dat je door wilt gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?",
+            "error_one_text": "U hebt slechts één persoon geselecteerd; u kunt zoveel mensen selecteren als u wilt. Weet u zeker dat u door wilt gaan?"
         }
     },
     
@@ -572,7 +572,7 @@
             {"id": 5, "value": "Helemaal niet plezierig"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -591,7 +591,7 @@
         ],
         
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -609,7 +609,7 @@
             {"id": 5, "value": "Helemaal niet waarschijnlijk "}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -638,7 +638,7 @@
             {"id": 5, "value": "Helemaal niet mee eens"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -656,7 +656,7 @@
             {"id": 5, "value": "Helemaal niet mee eens"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -674,7 +674,7 @@
             {"id": 5, "value": "Helemaal niet mee eens"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -692,7 +692,7 @@
             {"id": 5, "value": "Helemaal niet mee eens"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -710,7 +710,7 @@
             {"id": 5, "value": "Helemaal niet mee eens"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -728,7 +728,7 @@
             {"id": 5, "value": "Helemaal niet mee eens"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -746,7 +746,7 @@
             {"id": 5, "value": "Helemaal niet mee eens"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -770,7 +770,7 @@
             {"id": 11, "value": "10 (heel positief)"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -794,7 +794,7 @@
             {"id": 11, "value": "10 (heel positief)"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -818,7 +818,7 @@
             {"id": 11, "value": "10 (heel positief)"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -842,7 +842,7 @@
             {"id": 11, "value": "10 (heel positief)"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -866,7 +866,7 @@
             {"id": 11, "value": "10 (heel positief)"}
         ],
         "question_options": {
-            "error_empty_text":"Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text":"U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -880,7 +880,7 @@
         "question_options": {
             "extra_text": "Je mag zo veel namen aanklikken als je wil.",
             "error_empty_text": "U heeft geen persoon aangeklikt, u mag zo veel personen aanklikken als u wilt. Weet u zeker dat u door wilt gaan?",
-            "error_one_text": "Je hebt maar één klasgenoot aangeklikt, je mag zo veel klasgenoten aanklikken als je wil. Weet je zeker dat je door wil gaan?"
+            "error_one_text": "U heeft maar één klasgenoot aangeklikt, u mag zo veel klasgenoten aanklikken als u wilt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -893,8 +893,8 @@
         "question_content": "Wie van deze personen behoort tot de lagere sociale klasse in Nederland?",
         "question_options": {
             "extra_text": "Je mag zo veel namen aanklikken als je wil.",
-            "error_empty_text": "Je hebt geen klasgenoot aangeklikt, je mag zo veel klasgenoten aanklikken als je wil. Weet je zeker dat je door wil gaan?",
-            "error_one_text": "Je hebt maar één klasgenoot aangeklikt, je mag zo veel klasgenoten aanklikken als je wil. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen klasgenoot aangeklikt, u mag zo veel klasgenoten aanklikken als u wilt. Weet u zeker dat u door wilt gaan?",
+            "error_one_text": "U heeft maar één klasgenoot aangeklikt, u mag zo veel klasgenoten aanklikken als u wilt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -906,10 +906,10 @@
         "question_title": "Migratie achtergrond klasgenoten",
         "question_content": "Wie van deze personen heeft een migratieachtergrond? (D.w.z. ze of hun ouders zijn niet in Nederland geboren)",
         "question_options": {
-            "extra_text": "Je mag zo veel namen aanklikken als je wil.",
-            "error_text": "Je hebt geen vrienden opgeven!",
-            "error_empty_text": "Je hebt geen klasgenoot aangeklikt, je mag zo veel klasgenoten aanklikken als je wil. Weet je zeker dat je door wil gaan?",
-            "error_one_text": "Je hebt maar één klasgenoot aangeklikt, je mag zo veel klasgenoten aanklikken als je wil. Weet je zeker dat je door wil gaan?"
+            "extra_text": "U mag zo veel namen aanklikken als u wilt.",
+            "error_text": "U heeft geen vrienden opgeven!",
+            "error_empty_text": "U heeft geen klasgenoot aangeklikt, u mag zo veel klasgenoten aanklikken als u wilt. Weet u zeker dat u door wilt gaan?",
+            "error_one_text": "U heeft maar één klasgenoot aangeklikt, u mag zo veel klasgenoten aanklikken als u wilt. Weet u zeker dat u door wilt gaan?"
         }
     },
     
