@@ -38,6 +38,8 @@ class SurveyTable extends Component
 
     public ?string $qualtrics_param = null;
 
+    public ?string $participant_source = null;
+
     public ?DateTime $started_at = null;
 
     public ?DateTime $finished_at = null;
@@ -55,18 +57,15 @@ class SurveyTable extends Component
 
     public bool $bulkDisabled = true;
 
-    //Update & Store Rules
-    protected array $rules =
-        [
-            'survey_code' => 'string',
-            'qualtrics_name' => 'string',
-            'qualtrics_id' => 'string',
-            'qualtrics_param' => 'string',
-        ];
-
-    protected array $messages = [
-        //
+    protected array $rules = [
+        'survey_code' => 'required|string|unique:surveys,survey_code',
+        'qualtrics_name' => 'nullable|string',
+        'qualtrics_id' => 'nullable|string',
+        'qualtrics_param' => 'nullable|string',
+        'participant_source' => 'nullable|string|in:friends',
     ];
+
+    protected array $messages = [];
 
     protected string $paginationTheme = 'bootstrap';
 
@@ -99,6 +98,7 @@ class SurveyTable extends Component
         $this->qualtrics_name = $survey->qualtrics_name;
         $this->qualtrics_id = $survey->qualtrics_id;
         $this->qualtrics_param = $survey->qualtrics_param;
+        $this->participant_source = $survey->participant_source;
         $this->started_at = $survey->started_at;
         $this->finished_at = $survey->finished_at;
         $this->created_at = $survey->created_at;
@@ -109,7 +109,9 @@ class SurveyTable extends Component
 
     public function update()
     {
-        $validatedData = $this->validate();
+        $rules = $this->rules;
+        $rules['survey_code'] = 'required|string|unique:surveys,survey_code,'.$this->survey_id;
+        $validatedData = $this->validate($rules);
         $this->survey->update($validatedData);
         $this->refresh('Survey successfully updated!');
     }
@@ -157,6 +159,7 @@ class SurveyTable extends Component
             'qualtrics_name',
             'qualtrics_id',
             'qualtrics_param',
+            'participant_source',
             'started_at',
             'finished_at',
             'created_at',

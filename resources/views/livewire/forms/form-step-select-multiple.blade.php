@@ -3,14 +3,21 @@
                 :json-question="$jsonQuestion">
     <div id="scope-form-step15" class="set-fade-in">
         <div class="container text-center">
-            <h6 class="pb-3 mt-4 text-center mx-4">{!! ucfirst(printWithQuestionOptions( $jsonQuestion->question_content, $questionOptions, 2)) !!} </h6>
+            <h6 class="pb-3 mt-4 text-center mx-4">{!! ucfirst(printWithQuestionOptions( $jsonQuestion->question_content, $questionOptions, data_get($jsonQuestion, 'question_options.question_content_option', 2))) !!} </h6>
         </div>
-        <livewire:partials.students-buttons
-                wire:key="students-buttons-{{ time() }}"
-                :students="$students"
-                :subject="$subject"
-                :showShrink="$showShrink"
-        />
+        <div class="container-sm">
+            <div class="row justify-content-center">
+                <div class="col-11 col-lg-8 select-multiple-subject">
+                    <livewire:partials.students-buttons
+                            wire:key="students-buttons-{{ time() }}"
+                            :students="$students"
+                            :subject="$subject"
+                            :showShrink="$showShrink"
+                                :center-subject="true"
+                    />
+                </div>
+            </div>
+        </div>
 
         <div class="container-sm">
             <div class="row justify-content-center align-items-center text-center">
@@ -21,7 +28,7 @@
                                 id="{{$answerSelected['id']}}"
                                 class="btn press-buttons-inline rounded"
                                 wire:click="removeSelectedSquare({{$answerSelected['id']}})"
-                                style="height: 50px; border: solid 2px orange;padding-top: 10px;">
+                                style="min-height: 50px; height: auto; border: solid 2px orange;padding-top: 10px; white-space: normal">
                             {{ ucfirst(printWithQuestionOptions( $answerSelected['value'], $questionOptions, 3)) }}
                         </button>
                     @else
@@ -49,5 +56,4 @@
         </div>
     </div>
 </x-layouts.form>
-
 

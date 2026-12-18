@@ -3,9 +3,12 @@
 namespace App\Livewire\Forms;
 
 use App\Livewire\Partials\FormButtons;
+use App\Models\Survey;
 use App\Models\SurveyAnswer;
+use App\Models\SurveyFriend;
 use Closure;
 use Illuminate\Support\Facades\Log;
+use Illuminate\Support\Facades\Session;
 use Livewire\Component;
 use Throwable;
 
@@ -50,6 +53,12 @@ class FormStepSelectMultiple extends Component
         'set-sub-step-up' => 'stepUp',
         'save' => 'save',
     ];
+
+    #[Computed(persist: true)]
+    public function getSurvey(): Survey
+    {
+        return Survey::find(session::get('survey-id'));
+    }
 
     public function rules(): array
     {
@@ -159,8 +168,13 @@ class FormStepSelectMultiple extends Component
     {
         $this->loading = false;
         if ($this->jsonQuestion->depends_on_question !== null && $this->subject !== null) {
-            $this->questionOptions = setNationalityOptions($this->jsonQuestion->depends_on_question, $this->subject['id']);
+            if ($this->getSurvey()->usesFriends() && $this->jsonQuestion->depends_on_question == 49) {
+                $this->questionOptions = setFriendNationalityOptions($this->jsonQuestion->depends_on_question, $this->subject['country_id'], $this->subject['other_country']);
+            } else {
+                $this->questionOptions = setNationalityOptions($this->jsonQuestion->depends_on_question, $this->subject['id']);
+            }
         }
+
 
         return view('livewire.forms.form-step-select-multiple');
     }
@@ -206,14 +220,14 @@ class FormStepSelectMultiple extends Component
     public function setStudents(): void
     {
         // By default, set al students:
-        $this->students = $this->form->getStudentsWithoutActiveStudent();
-        if ($this->jsonQuestion->depends_on_question) {
-            // Get students based on the response of another question:
-            $this->students = $this->form->getStudentsOtherEthnicityWithResponse($this->jsonQuestion->depends_on_question);
-        }
-        if ($this->jsonQuestion->id == 49) {
-            // exception, question id 49 had specific logic.
-            $this->students = $this->form->getStudentsFotQuestion49($this->jsonQuestion->depends_on_question);
-        }
+        $this->students = $this->form->getSelectablesForQuestion($this->jsonQuestion);
+        // if ($this->jsonQuestion->depends_on_question) {
+        //     // Get students based on the response of another question:
+        //     $this->students = $this->form->getStudentsOtherEthnicityWithResponse($this->jsonQuestion->depends_on_question);
+        // }
+        // if ($this->jsonQuestion->id == 49) {
+        //     // exception, question id 49 had specific logic.
+        //     $this->students = $this->form->getStudentsFotQuestion49($this->jsonQuestion->depends_on_question);
+        // }
     }
 }

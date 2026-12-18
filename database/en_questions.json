@@ -13,6 +13,7 @@
     {
         "question_id": 1,
         "order": 1,
+        "enabled": false,
         "question_type": "text",
         "question_title": "Class code ",
         "question_content": "What is the code of your network?",
@@ -24,6 +25,7 @@
     {
         "question_id": 2,
         "order": 2,
+        "enabled": false,
         "question_type": "text",
         "question_title": "Frst name",
         "question_content": "What is your first name?",
@@ -128,6 +130,40 @@
         }
     },
     {
+        "question_id": 54,
+        "order": 8.5,
+        "form_type": "multi_text",
+        "question_type": "array",
+        "question_title": "Who are your friends?",
+        "question_content": "Please list the first names of 10 friends or acquaintances without a migratory background. You may use nicknames or initials as long as you know who you mean.",
+        "question_options": {
+            "extra_text": "Use the same name for a person if you list them in both questions.",
+            "error_empty_text": "Please fill in all 10 names.",
+            "error_unique_text": "This name has already been entered.",
+            "available_inputs": 10,
+            "mandatory_inputs": 10,
+            "friend_source": true
+        }
+    },
+    {
+        "question_id": 55,
+        "order": 8.4,
+        "form_type": "multi_text",
+        "question_type": "array",
+        "question_title": "Friends with a migratory background",
+        "question_content": "List the first names of up to five friends or acquaintances with a migratory background (they or one or both of their parents were born outside the Netherlands).",
+        "question_options": {
+            "extra_text": "Enter the names of your friends or acquaintances with a migratory background.",
+            "error_empty_text": "Enter at least one name.",
+            "error_unique_text": "This name has already been entered.",
+            "error_fewer_text": "You entered fewer than five names. Are you sure you want to continue?",
+            "available_inputs": 5,
+            "mandatory_inputs": 1,
+            "warning_below_inputs": 5,
+            "friend_source_migratory_background": true
+        }
+    },
+    {
         "question_id": 10,
         "order": 9,
         "form_type": "select_students",
@@ -137,7 +173,8 @@
         "question_options": {
             "extra_text": "You can tick as many as you want.",
             "error_empty_text": "You didn't select anyone, you can select as many people as you want. Are you sure you want to continue?",
-            "error_one_text": "You only selected one person, you can select as many people as you want. Are you sure you want to continue?"
+            "error_one_text": "You only selected one person, you can select as many people as you want. Are you sure you want to continue?",
+            "student_group_source_question_id": 54
         }
     },
     {
@@ -177,7 +214,9 @@
             "extra_text": "You can tick as many as you want.",
             "error_text": "You did not indicate any friends!",
             "error_empty_text": "You didn't select anyone, you can select as many people as you want. Are you sure you want to continue?",
-            "error_one_text": "You only selected one person, you can select as many people as you want. Are you sure you want to continue?"
+            "error_one_text": "You only selected one person, you can select as many people as you want. Are you sure you want to continue?",
+            "subjects_source": "migratory_background",
+            "answers_order": "migratory_background_first"
         }
     },
     {
