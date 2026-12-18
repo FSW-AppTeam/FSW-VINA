@@ -4,6 +4,7 @@ namespace App\Livewire\Forms;
 
 use App\Models\SurveyAnswer;
 use App\Models\SurveyQuestion;
+use App\Models\Survey;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Request;
 use Illuminate\Support\Facades\Session;
@@ -50,6 +51,13 @@ class StepController extends Component
     {
         $this->jsonQuestion = json_decode(file_get_contents(resource_path('surveys/q-outro.json')), false);
     }
+
+     #[Computed(persist: true)]
+    public function getSurvey(): Survey
+    {
+        return Survey::find(session::get('survey-id'));
+    }
+
 
     public function mount()
     {
@@ -122,6 +130,18 @@ class StepController extends Component
 
     public function back(): void
     {
+        if (($this->jsonQuestion->id ?? null) === 57 || Session::get('survey-ineligible')) {
+            $returnQuestionId = Session::get('survey-ineligible-return-question', 7);
+            Session::forget('survey-ineligible');
+            Session::forget('survey-ineligible-return-question');
+            $this->jsonQuestion = SurveyQuestion::findOrFail($returnQuestionId);
+            $this->stepId = $this->jsonQuestion->order;
+            $this->setActiveStep($this->jsonQuestion);
+            $this->setSavedAnswers();
+
+            return;
+        }
+
         if ($this->hasSubQuestions()) {
             $this->dispatch('set-sub-step-down');
 
@@ -132,6 +152,13 @@ class StepController extends Component
         $question = SurveyQuestion::where('order', '<=', $this->stepId)
             ->orderBy('order', 'desc')
             ->where('enabled', true)->first();
+
+        while ($question && $this->shouldSkipQuestion($question)) {
+            $question = SurveyQuestion::where('order', '<', $question->order)
+                ->orderBy('order', 'desc')
+                ->where('enabled', true)->first();
+        }
+
         // In case of a question is disabled, skip it. We have to set the order as the new stpId
         $this->stepId = $question->order;
         $this->jsonQuestion = $question;
@@ -201,15 +228,15 @@ class StepController extends Component
             return;
         }
 
-        if ($this->isLastQuestion()) {
-            $this->activeStep = 'forms.form-step-outro';
+        if (isset($jsonQuestion->form_type)) {
+            // If formtype is set, a dynamic form is used.
+            $this->activeStep = 'forms.form-step-'.$jsonQuestion->form_type;
 
             return;
         }
 
-        if (isset($jsonQuestion->form_type)) {
-            // If formtype is set, a dynamic form is used.
-            $this->activeStep = 'forms.form-step-'.$jsonQuestion->form_type;
+        if ($this->isLastQuestion()) {
+            $this->activeStep = 'forms.form-step-outro';
 
             return;
         }
@@ -230,15 +257,36 @@ class StepController extends Component
 
     public function setQuestion()
     {
+        if (Session::get('survey-ineligible')) {
+            $this->jsonQuestion = SurveyQuestion::findOrFail(57);
+            $this->stepId = $this->jsonQuestion->order;
+            $this->activeStep = 'forms.form-step-display';
+
+            return;
+        }
+
         $question = SurveyQuestion::where('order', '>=', $this->stepId)
             ->orderBy('order', 'asc')
-            ->where('enabled', true)->first();
+            ->where('enabled', true)
+            ->first();
         // In case of a question is disabled, skip it. We have to set the order as the new stpId
         $this->stepId = $question->order;
         $this->jsonQuestion = $question;
 
+        if ($this->shouldSkipQuestion($this->jsonQuestion)) {
+            $this->stepId++;
+            $this->setQuestion();
+
+            return;
+        }
+
         if (isset($this->jsonQuestion->depends_on_question)) {
-            if (in_array($this->jsonQuestion->id, [36, 39, 40, 41, 42, 50, 51, 52])) {
+
+            if ($this->getSurvey()->usesFriends() and !$this->jsonQuestion->id === 36){
+                return;
+            }
+
+            if (in_array($this->jsonQuestion->id, [36, 40, 41, 42, 50, 51, 52])) {
 
                 $savedAnswer = SurveyAnswer::where('question_id', $this->jsonQuestion->depends_on_question)
                     ->where('student_id', session('student-id'))
@@ -252,7 +300,7 @@ class StepController extends Component
 
                     return;
                 }
-
+                
                 $this->questionOptions = setNationalityOptions($this->jsonQuestion->depends_on_question);
             }
             if ($this->jsonQuestion->id == 38) {
@@ -264,10 +312,43 @@ class StepController extends Component
         }
     }
 
+    private function shouldSkipQuestion(SurveyQuestion $question): bool
+    {
+        if ($question->id === 55 && $question->depends_on_question) {
+            $answer = SurveyAnswer::where('question_id', $question->depends_on_question)
+                ->where('student_id', session('student-id'))
+                ->value('student_answer');
+
+            if ((int) $answer !== 1) {
+                return true;
+            }
+        }
+
+        $usesMigratoryFriends = data_get($question, 'question_options.answers_source') === 'migratory_background'
+            || data_get($question, 'question_options.subjects_source') === 'migratory_background';
+
+        if (! $usesMigratoryFriends) {
+            return false;
+        }
+
+        $survey = Survey::find(session('survey-id'));
+        if (! $survey || ! $survey->usesFriends()) {
+            return false;
+        }
+
+        return data_get($question, 'question_options.answers_source') === 'migratory_background'
+            ? empty($this->form->getSelectablesForQuestion($question))
+            : empty($this->form->getSubjectsForQuestion($question));
+    }
+
     // Specific logic for question id 38
     private function checkDependingQuestion38()
     {
-        if (empty($this->form->getStudentsOtherEthnicityWithResponse($this->jsonQuestion->depends_on_question))) {
+        $selectables = $this->getSurvey()->usesFriends()
+            ? $this->form->getSelectablesForQuestion($this->jsonQuestion)
+            : $this->form->getStudentsOtherEthnicityWithResponse($this->jsonQuestion->depends_on_question);
+
+        if (empty($selectables)) {
             // Skip this question when the depending question has no answer
             $this->stepId++;
             $this->setQuestion();

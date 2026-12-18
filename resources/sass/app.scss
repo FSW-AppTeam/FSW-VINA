@@ -70,6 +70,10 @@ html, body {
     margin: 0;
 }
 
+html {
+    scrollbar-gutter: stable;
+}
+
 .card {
     height: 100vh; /* Fallback for browsers that do not support Custom Properties */
     height: calc(var(--vh, 1vh) * 100 - 90px  );
@@ -592,6 +596,7 @@ textarea:focus-visible, textarea:active {
     padding-left: 22px;
     overflow-x: hidden;
     overflow-y: auto;
+    scrollbar-gutter: stable;
 
     .btn:active {
       border: none;

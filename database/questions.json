@@ -13,6 +13,7 @@
     {
         "question_id": 1,
         "order": 1,
+        "enabled": false,
         "question_type": "text",
         "question_title": "Klascode ",
         "question_content": "Vul de code in die op het scherm staat:",
@@ -24,6 +25,7 @@
     {
         "question_id": 2,
         "order": 2,
+        "enabled": false,
         "question_type": "text",
         "question_title": "Voornamen",
         "question_content": "Vul je voornaam in",
@@ -37,10 +39,10 @@
         "order": 3,
         "question_type": "int",
         "question_title": "Leeftijd",
-        "question_content": "In welk jaar ben je geboren?",
+        "question_content": "In welk jaar bent u geboren?",
         "question_answer_options": [],
         "question_options": {
-            "error_empty_text": "Je hebt geen geboortejaar ingevoerd. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
@@ -49,7 +51,7 @@
         "form_type": "select",
         "question_type": "int",
         "question_title": "Geslacht",
-        "question_content": "Wat is jouw geslacht?",
+        "question_content": "Wat is uw geslacht?",
         "question_answer_options": [
             {"id": 1, "value": "Man"},
             {"id": 2, "value": "Vrouw"},
@@ -57,16 +59,17 @@
             {"id": 4, "value": "Anders"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
         "question_id": 33,
         "order": 5,
+        "enabled": false,
         "form_type": "select",
         "question_type": "int",
         "question_title": "Broers en zussen",
-        "question_content": "Hoeveel <b>oudere</b> broers en zussen heb je in totaal?",
+        "question_content": "Hoeveel <b>oudere</b> broers en zussen heb jij in totaal?",
         "question_answer_options": [
             {"id": 1, "value": "0"},
             {"id": 2, "value": "1"},
@@ -74,16 +77,17 @@
             {"id": 4, "value": "3 of meer"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
         "question_id": 34,
         "order": 6,
+        "enabled": false,
         "form_type": "select",
         "question_type": "int",
         "question_title": "Geboren",
-        "question_content": "In welke maand ben je geboren?",
+        "question_content": "In welke maand bent u geboren?",
         "question_answer_options": [
             {"id": 1, "value": "Januari"},
             {"id": 2, "value": "Februari"},
@@ -99,82 +103,118 @@
             {"id": 12, "value": "December"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
         "question_id": 35,
         "order": 7,
+        "enabled": false,
         "form_type": "text",
         "question_type": "string",
         "question_title": "Vrouwlijke verzorger",
         "question_content": "Wat is de eerste letter van de voornaam van jouw moeder (of vrouwelijke verzorger)?",
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord gegeven. Weet je zeker dat je door wil gaan?",
+            "error_empty_text": "U heeft geen antwoord gegeven. Weet u zeker dat u door wilt gaan?",
             "validation_max": 1
-        }
-    },
-    {
-        "question_id": 5,
-        "order": 8,
-        "form_type": "select",
-        "question_type": "int",
-        "question_title": "Opleidingsniveau",
-        "question_content": "Welk niveau is jouw opleiding?",
-        "question_answer_options": [
-            {"id": 1, "value": "Niveau 1"},
-            {"id": 2, "value": "Niveau 2"},
-            {"id": 3, "value": "Niveau 3"},
-            {"id": 4, "value": "Niveau 4"},
-            {"id": 5, "value": "Havo"},
-            {"id": 6, "value": "VWO"}
-        ],
-        "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
-        }
-    },
-    {
-        "question_id": 6,
-        "order": 9,
-        "form_type": "select",
-        "question_type": "int",
-        "question_title": "Tijd in klas",
-        "question_content": "Hoe lang zit je al in deze klas?",
-        "question_answer_options": [
-            {"id": 1, "value": "Minder dan een jaar"},
-            {"id": 2, "value": "1 tot 2 jaar"},
-            {"id": 3, "value": "2 tot 3 jaar"},
-            {"id": 4, "value": "3 jaar of langer"}
-        ],
-        "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
         }
     },
     {
         "question_id": 7,
         "order":10,
         "question_type": "json",
-        "question_title": "Herkomstland",
-        "question_content": "Heeft jouw familie nog een ander herkomstland dan Nederland? Zo ja, welk land is dat? ",
+        "question_title": "born",
+        "question_content": "In welk land bent u geboren?",
         "question_answer_options": [
-            {"id": 1, "value": "Geen ander land"},
+            {"id": 1, "value": "Nederland"},
             {"id": 2, "value": "Turkije"},
             {"id": 3, "value": "Marokko"},
             {"id": 4, "value": "Suriname"},
-            {"id": 5, "value": "Voormalige Nederlandse Antillen"},
-            {"id": 6, "value": "Ander land, namelijk: "},
-            {"id": 7, "value": "Wil ik niet zeggen"}
+            {"id": 5, "value": "Nederlandse Antillen"},
+            {"id": 6, "value": "Ander land, namelijk: "}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?",
-            "error_invalid_option": "Je moet een land invoeren dat in de lijst staat.",
-            "extra_text": "Als er meerdere zijn, kies dan het land dat jij het meest belangrijk vindt.",
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?",
+            "extra_text": "",
+            "error_invalid_option": "U moet een land invoeren dat in de lijst staat.",
             "question_custom_input_title": "Herkomstland (ander)"
+        }
+    },
+    
+    {
+        "question_id": 8,
+        "order": 11,
+        "form_type": "select",
+        "question_type": "int",
+        "question_title": "bornparents",
+        "question_content": "Zijn uw ouders in Nederland geboren?",
+        "question_answer_options": [
+            {"id": 1, "value": "Ja, allebei"},
+            {"id": 2, "value": "Ja, een van mijn ouders"},
+            {"id": 3, "value": "Nee, geen van beiden"},
+            {"id": 4, "value": "Weet ik niet"}
+        ],
+        "question_options": {
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
 
     {
+        "question_id": 9,
+        "order": 12,
+        "form_type": "select",
+        "question_type": "int",
+        "question_title": "educ",
+        "question_content": "Wat is uw hoogst afgeronde opleiding? Als u nu een opleiding volgt, kies dan het niveau van die opleiding.",
+        "question_answer_options": [
+            {"id": 1, "value": "Geen"},
+            {"id": 2, "value": "Basisschool"},
+            {"id": 3, "value": "VMBO"},
+            {"id": 4, "value": "Havo/Vwo"},
+            {"id": 5, "value": "MBO"},
+            {"id": 6, "value": "HBO"},
+            {"id": 7, "value": "WO"}
+        ],
+        "question_options": {
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
+        }
+    },
+    {
+        "question_id": 13,
+        "order": 13,
+        "form_type": "select",
+        "question_type": "int",
+        "question_title": "werk",
+        "question_content": "Hebt u op dit moment betaald werk of niet? Welke situatie in onderstaande lijst is het meest op u van toepassing. Indien u meer dan één baan hebt, dan gaat het over uw belangrijkste baan.",
+        "question_answer_options": [
+            {"id": 1, "value": "30 of meer uur per week in dienstverband"},
+            {"id": 2, "value": "Minder dan 30 uur per week in dienstverband"},
+            {"id": 3, "value": "Zelfstandig"},
+            {"id": 4, "value": "Gepensioneerd"},
+            {"id": 5, "value": "Huisman/huisvrouw en geen betaald werk"},
+            {"id": 6, "value": "Student"},
+            {"id": 7, "value": "Werkloos"},
+            {"id": 8, "value": "Arbeidsongeschikt"},
+            {"id": 9, "value": "Anders"}
+        ],
+        "question_options": {
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
+        }
+    },
+    {
+        "question_id": 58,
+        "order": 14,
+        "form_type": "display",
+        "question_type": "text",
+        "question_title": "Info",
+        "question_content": "<strong>De volgende vragen gaan over uw vrienden of kennissen. Door technische problemen loopt de vragenlijst hier soms vast. Mocht dit gebeuren, refresh dan de pagina in uw browser. U hoeft dan niet helemaal opnieuw te beginnen. </strong>",
+        "question_options": {
+            "extra_text": ""
+        }
+    },
+    {
         "question_id": 50,
+        "enabled": false,
         "order": 11,
         "form_type": "select",
         "question_type": "int",
@@ -189,11 +229,12 @@
             {"id": 5, "value": "Helemaal mee eens"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
         "question_id": 51,
+        "enabled": false,
         "order": 12,
         "form_type": "select",
         "question_type": "int",
@@ -209,11 +250,12 @@
             {"id": 5, "value": "Helemaal mee eens"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
         "question_id": 52,
+        "enabled": false,
         "order": 13,
         "form_type": "select",
         "question_type": "int",
@@ -228,12 +270,13 @@
             {"id": 5, "value": "Helemaal mee eens"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
         "question_id": 36,
         "order": 14,
+        "enabled": false,
         "form_type": "select",
         "question_type": "int",
         "depends_on_question": 7,
@@ -247,330 +290,663 @@
             {"id": 5, "value": "Alleen als :questionOptions"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
-    {
-        "question_id": 39,
+     {
+        "question_id": 56,
         "order": 15,
         "form_type": "select",
         "question_type": "int",
-        "depends_on_question": 7,
-        "question_title": "Identiteit denial class",
-        "question_content": "Hoe denk je dat de meeste klasgenoten jou zien? <br> <br> <b>De meeste klasgenoten</b> zien mij:",
+        "question_title": "FrMig",
+        "question_content": "Heeft u vrienden of kennissen met een migratieachtergrond (wie zelf of wiens ouders niet in Nederland zijn geboren)?",
         "question_answer_options": [
-            {"id": 1, "value": "Alleen als Nederlands"},
-            {"id": 2, "value": "Meer als Nederlands"},
-            {"id": 3, "value": "Evenveel Nederlands en :questionOptions"},
-            {"id": 4, "value": "Meer als :questionOptions"},
-            {"id": 5, "value": "Alleen als :questionOptions"}
+            {"id": 1, "value": "Ja"},
+            {"id": 2, "value": "Nee"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
-    {
-        "question_id": 40,
+    
+   {
+        "question_id": 55,
         "order": 16,
-        "form_type": "select",
-        "question_type": "int",
-        "depends_on_question": 7,
-        "question_title": "Identiteit denial society",
-        "question_content": "Hoe denk je dat de meeste Nederlanders jou zien? <br> <br> <b>De meeste Nederlanders </b> zien mij:",
-        "question_answer_options": [
-            {"id": 1, "value": "Alleen als Nederlands"},
-            {"id": 2, "value": "Meer als Nederlands"},
-            {"id": 3, "value": "Evenveel Nederlands en :questionOptions"},
-            {"id": 4, "value": "Meer als :questionOptions"},
-            {"id": 5, "value": "Alleen als :questionOptions"}
-        ],
+        "form_type": "multi_text",
+        "question_type": "array",
+        "depends_on_question": 56,
+        "question_title": "migrant Names",
+        "question_content": "Wat zijn de voornamen van uw vrienden of kennissen <strong>met een migratieachtergrond</strong>?",
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "extra_text": "U mag er maximaal vijf noemen. Als u meer vrienden of kennissen met een migratieachtergrond heeft, noem dan de vijf die het meest belangrijk voor u zijn.<br><br>Als u wilt, mag u ook bijnamen of voorletters geven, als u maar onthoudt over wie het gaat.",
+            "error_empty_text": "Vul minimaal één naam in.",
+            "error_unique_text": "Naam is al eerder gebruik.",
+            "error_fewer_text": "U mag hier de namen van 5 personen invullen. Weet u zeker dat u door wilt gaan?",
+            "available_inputs": 5,
+            "mandatory_inputs": 1,
+            "warning_below_inputs": 5,
+            "friend_source_migratory_background": true
         }
     },
+    
     {
-        "question_id": 41,
-        "order": 14,
-        "form_type": "select",
-        "question_type": "int",
-        "depends_on_question": 7,
-        "question_title": "Identiteit denial minority",
-        "question_content": "Hoe denk je dat de meeste :questionOptions mensen in Nederland jou zien? <br> <br> <b>De meeste :questionOptions mensen in Nederland </b> zien mij: ",
-        "question_answer_options": [
-            {"id": 1, "value": "Alleen als Nederlands"},
-            {"id": 2, "value": "Meer als Nederlands"},
-            {"id": 3, "value": "Evenveel Nederlands en :questionOptions"},
-            {"id": 4, "value": "Meer als :questionOptions"},
-            {"id": 5, "value": "Alleen als :questionOptions"}
-        ],
-        "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
-        }
-    },
-    {
-        "question_id": 42,
-        "order": 15,
-        "form_type": "select",
-        "question_type": "int",
-        "depends_on_question": 7,
-        "question_title": "Identiteit denial minority",
-        "question_content": "Hoe vaak gebruik je :questionOptions woorden als je Nederlands spreekt op school? ",
-        "question_answer_options": [
-            {"id": 1, "value": "Nooit"},
-            {"id": 2, "value": "Zelden"},
-            {"id": 3, "value": "Af en toe"},
-            {"id": 4, "value": "Vaak"},
-            {"id": 5, "value": "Heel vaak"}
-        ],
-        "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
-        }
-    },
-    {
-        "question_id": 43,
+        "question_id": 54,
         "order": 17,
-        "depends_on_question": 7,
-        "form_type": "display",
-        "question_type": "instruction",
-        "question_title": "Eigen vriende tussentext",
-        "question_content": "De volgende vragen gaan over jouw klasgenoten."
+        "form_type": "multi_text",
+        "question_type": "array",
+        "question_title": "netwerk",
+        "question_content": "We willen ook graag vragen stellen over uw vrienden of kennissen <strong>zonder migratieachtergrond</strong>. Hiermee bedoelen we mensen die alleen een Nederlandse achtergrond hebben. <br><br>Noem alstublieft 10 voornamen van Nederlandse vrienden of kennissen. Denk hierbij aan mensen met wie u praat over dingen die voor u belangrijk zijn.",
+        "question_options": {
+            "extra_text": "Als u wilt, mag u ook bijnamen of voorletters geven, als u maar onthoudt over wie het gaat.",
+            "error_empty_text": "U kunt pas verder als u 10 namen hebt ingevuld. Denk aan mensen met wie u over het nieuws, politiek of maatschappelijke onderwerpen praat. Denk aan familieleden en collega’s.",
+            "error_unique_text": "Naam is al bezet.",
+            "available_inputs": 10,
+            "mandatory_inputs": 10,
+            "friend_source": true
+        }
     },
+    
     {
         "question_id": 10,
         "order": 18,
         "form_type": "select_students",
         "question_type": "array",
-        "question_title": "Eigen vrienden - basis",
-        "question_content": "Met welke klasgenoten ga jij <b>het beste</b> om?",
+        "question_title": "men",
+        "question_content": "Wie van deze personen zijn mannen? Klik op de namen van alle mannen in uw netwerk.",
         "question_options": {
-            "extra_text": "Je mag zo veel klasgenoten aanklikken als je wil.",
-            "error_empty_text": "Je hebt geen klasgenoot aangeklikt, je mag zo veel klasgenoten aanklikken als je wil. Weet je zeker dat je door wil gaan?",
-            "error_one_text": "Je hebt maar één klasgenoot aangeklikt, je mag zo veel klasgenoten aanklikken als je wil. Weet je zeker dat je door wil gaan?"
-        }
-    },
-    {
-        "question_id": 44,
-        "order": 19,
-        "form_type": "select_students",
-        "question_type": "array",
-        "question_title": "Eigen vrienden - school",
-        "question_content": "Welke klasgenoten zie je regelmatig <b>buiten school?</b>",
-        "question_options": {
-            "extra_text": "Je mag zo veel klasgenoten aanklikken als je wil.",
-            "error_empty_text": "Je hebt geen klasgenoot aangeklikt, je mag zo veel klasgenoten aanklikken als je wil. Weet je zeker dat je door wil gaan?",
-            "error_one_text": "Je hebt maar één klasgenoot aangeklikt, je mag zo veel klasgenoten aanklikken als je wil. Weet je zeker dat je door wil gaan?"
-        }
-    },
-    {
-        "question_id": 45,
-        "order": 20,
-        "form_type": "select_students",
-        "question_type": "array",
-        "question_title": "Eigen vrienden - online",
-        "question_content": "Met welke klasgenoten heb je regelmatig contact op <b> sociale media</b> (bijv. Instagram, Snapchat)?",
-        "question_options": {
-            "extra_text": "Je mag zo veel klasgenoten aanklikken als je wil.",
-            "error_empty_text": "Je hebt geen klasgenoot aangeklikt, je mag zo veel klasgenoten aanklikken als je wil. Weet je zeker dat je door wil gaan?",
-            "error_one_text": "Je hebt maar één klasgenoot aangeklikt, je mag zo veel klasgenoten aanklikken als je wil. Weet je zeker dat je door wil gaan?"
-        }
-    },
-    {
-        "question_id": 46,
-        "order": 21,
-        "form_type": "select_students",
-        "question_type": "array",
-        "question_title": "Eigen vrienden - dislike",
-        "question_content": "Met welke klasgenoten ga jij <b>liever niet om</b>? ",
-        "question_options": {
-            "extra_text": "Je mag zo veel klasgenoten aanklikken als je wil.",
-            "error_empty_text": "Je hebt geen klasgenoot aangeklikt, je mag zo veel klasgenoten aanklikken als je wil. Weet je zeker dat je door wil gaan?",
-            "error_one_text": "Je hebt maar één klasgenoot aangeklikt, je mag zo veel klasgenoten aanklikken als je wil. Weet je zeker dat je door wil gaan?"
-        }
-    },
-    {
-        "question_id": 47,
-        "order": 22,
-        "form_type": "select_students",
-        "question_type": "array",
-        "question_title": "Popularity",
-        "question_content": "Welke klasgenoten zijn het meest <b>populair</b>? ",
-        "question_options": {
-            "extra_text": "Je mag zo veel klasgenoten aanklikken als je wil.",
-            "error_empty_text": "Je hebt geen klasgenoot aangeklikt, je mag zo veel klasgenoten aanklikken als je wil. Weet je zeker dat je door wil gaan?",
-            "error_one_text": "Je hebt maar één klasgenoot aangeklikt, je mag zo veel klasgenoten aanklikken als je wil. Weet je zeker dat je door wil gaan?"
-        }
-    },
-    {
-        "question_id": 12,
-        "order": 23,
-        "form_type": "select_for_subject",
-        "question_type": "json",
-        "question_title": "Vrienden van klasgenoten",
-        "question_content": "Met wie gaat de volgende klasgenoot het beste om?",
-        "question_options": {
-            "extra_text": "Je mag zo veel klasgenoten aanklikken als je wil.",
-            "error_text": "Je hebt geen vrienden opgeven!",
-            "error_empty_text": "Je hebt geen klasgenoot aangeklikt, je mag zo veel klasgenoten aanklikken als je wil. Weet je zeker dat je door wil gaan?",
-            "error_one_text": "Je hebt maar één klasgenoot aangeklikt, je mag zo veel klasgenoten aanklikken als je wil. Weet je zeker dat je door wil gaan?"
-        }
-    },
-    {
-        "question_id": 48,
-        "order": 24,
-        "form_type": "select_students",
-        "question_type": "array",
-        "question_title": "Migratie achtergrond klasgenoten",
-        "question_content": "Welke klasgenoten hebben volgens jou, naast Nederlands, ook een <b>andere afkomst</b>?",
-        "question_options": {
-            "extra_text": "Je mag zo veel klasgenoten aanklikken als je wil.",
-            "error_text": "Je hebt geen vrienden opgeven!",
-            "error_empty_text": "Je hebt geen klasgenoot aangeklikt, je mag zo veel klasgenoten aanklikken als je wil. Weet je zeker dat je door wil gaan?",
-            "error_one_text": "Je hebt maar één klasgenoot aangeklikt, je mag zo veel klasgenoten aanklikken als je wil. Weet je zeker dat je door wil gaan?"
-        }
-    },
-    {
-        "question_id": 38,
-        "order": 25,
-        "form_type": "select_multiple",
-        "question_type": "json",
-        "depends_on_question": 7,
-        "question_title": "Identiteit klasgenoten",
-        "question_content": "De volgende klasgenoot gaf aan dat hun familie ook nog een<b> :questionOptions </b>achtergrond heeft. \n\n \n\nHoe zie jij deze klasgenoot? ",
-        "question_answer_options": [
-            {"id": 1, "value": "Alleen als Nederlands"},
-            {"id": 2, "value": "Meer als Nederlands"},
-            {"id": 3, "value": "Evenveel Nederlands en :questionOptions"},
-            {"id": 4, "value": "Meer als :questionOptions"},
-            {"id": 5, "value": "Alleen als :questionOptions"}
-        ],
-        "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?",
-            "extra_text": "Je mag zo veel klasgenoten aanklikken als je wil."
-        }
+            "extra_text": "U mag zo veel personen aanklikken als u wilt.",
+            "error_empty_text": "U heeft geen persoon aangeklikt, u mag zo veel personen aanklikken als u wilt. Weet u zeker dat u door wilt gaan?",
+            "error_one_text": "U hebt slechts één persoon geselecteerd; u kunt zoveel mensen selecteren als u wilt. Weet u zeker dat u door wilt gaan?"
+            }
     },
     {
         "question_id": 49,
-        "order": 26,
-        "depends_on_question": 7,
-        "form_type": "select_multiple",
+        "order": 19, 
         "question_type": "json",
-        "question_title": "Etniciteit andere klasgenoten",
-        "question_content": "Je gaf aan dat de familie van de volgende klasgenoot ook nog een andere achtergrond heeft. <br> <br> Hoe zie jij de volgende klasgenoot? ",
+        "question_title": "ethnicity persons",
+        "question_content": "U gaaf aan dat deze persoon een migratieachtergrond heeft. Uit welk land komt de familie van deze persoon? ",
         "question_answer_options": [
             {
                 "id": 1,
-                "value": "Alleen als Nederlands"
+                "value": "Turkije"
             },
             {
                 "id": 2,
-                "value": "Meer als Nederlands"
+                "value": "Marokko"
             },
             {
                 "id": 3,
-                "value": "Evenveel Nederlands en de andere cultuur"
+                "value": "Suriname"
             },
             {
                 "id": 4,
-                "value": "Meer als iemand uit de andere cultuur"
+                "value": "Nederlandse Antillen / Aruba"
             },
             {
                 "id": 5,
-                "value": "Alleen als iemand uit de andere cultuur"
+                "value": "Ander land, namelijk: "
             }
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?",
-            "error_one_text": ""
+            "extra_text": "Als er meerdere zijn, kies dan het land dat jij het meest belangrijk vindt.",
+            "error_invalid_option": "U moet een land invoeren dat in de lijst staat.",
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?",
+            "error_one_text": "U hebt slechts één persoon geselecteerd; u kunt zoveel mensen selecteren als u wilt. Weet u zeker dat u door wilt gaan?", 
+            "answers_source": "migratory_background"
         }
     },
     {
         "question_id": 15,
-        "order": 27,
+        "order": 20,
         "form_type": "select_multiple",
         "question_type": "json",
-        "question_title": "Goed kennen",
-        "question_content": "Hoe goed ken je de volgende klasgenoot?",
+        "question_title": "dutch identity",
+        "question_content": "Hoe Nederlands is deze persoon in uw ogen?",
         "question_answer_options": [
-            {"id": 1, "value": "Heel goed"},
-            {"id": 2, "value": "Goed"},
-            {"id": 3, "value": "Een beetje"},
-            {"id": 4, "value": "Niet zo goed"},
-            {"id": 5, "value": "Helemaal niet"}
+            {"id": 1, "value": "Helemaal Nederlands"},
+            {"id": 2, "value": "Redelijk sterk Nederlands"},
+            {"id": 3, "value": "Een beetje Nederlands"},
+            {"id": 4, "value": "Niet Nederlands"},
+            {"id": 5, "value": "Helemaal niet Nederlands"}
         ],
         "question_options": {
-            "extra_text": "Je mag zo veel klasgenoten aanklikken als je wil.",
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?",
-            "error_one_text": "Je hebt maar één klasgenoot aangeklikt, je mag zo veel klasgenoten aanklikken als je wil. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?",
+            "error_one_text": "U hebt slechts één persoon geselecteerd; u kunt zoveel mensen selecteren als u wilt. Weet u zeker dat u door wilt gaan?",
+            "answers_source": "migratory_background"
         }
     },
     {
-        "question_id": 16,
-        "order": 28,
-        "form_type": "select",
-        "question_type": "int",
-        "question_title": "Immigratie houding – eigen",
-        "question_content": "Ben je het eens of oneens met de volgende stelling?   <br> <br> Er komen te veel immigranten naar Nederland ",
+        "question_id": 38,
+        "order": 21,
+        "form_type": "select_multiple",
+        "depends_on_question": 49,
+        "question_type": "json",
+        "question_title": "ethnic identity",
+        "question_content": "Hoe :questionOptions is deze persoon in uw ogen?",
         "question_answer_options": [
-            {"id": 1, "value": "Helemaal mee oneens"},
-            {"id": 2, "value": "Mee oneens"},
-            {"id": 3, "value": "Niet mee oneens, niet mee eens "},
-            {"id": 4, "value": "Mee eens "},
-            {"id": 5, "value": "Helemaal mee eens"}
+            {"id": 1, "value": "Helemaal :questionOptions"},
+            {"id": 2, "value": "Redelijk sterk :questionOptions"},
+            {"id": 3, "value": "Een beetje :questionOptions"},
+            {"id": 4, "value": "Niet :questionOptions"},
+            {"id": 5, "value": "Helemaal niet :questionOptions"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?", 
+            "answers_source": "migratory_background",
+            "question_content_option": 3
+        }
+    },
+    {
+        "question_id": 39,
+        "order": 22,
+        "form_type": "select_multiple",
+        "question_type": "json",
+        "question_title": "friends of contacts",
+        "question_content": "Tot zover u weet, heeft deze persoon meer Nederlandse vrienden of meer vrienden met een migratieachtergrond? ",
+        "question_answer_options": [
+            {"id": 1, "value": "Bijna alleen Nederlandse vrienden"},
+            {"id": 2, "value": "Voornamelijk Nederlandse vrienden"},
+            {"id": 3, "value": "Evenveel vrienden met een Nederlandse en een migratieachtergrond "},
+            {"id": 4, "value": "Voornamelijk vrienden met een migratieachtergrond"},
+            {"id": 5, "value": "Bijna alleen vrienden met een migratieachtergrond"}
+        ],
+        "question_options": {
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?", 
+            "answers_source": "migratory_background"
+        }
+    },
+    {
+        "question_id": 40,
+        "order": 23,
+        "form_type": "select",
+        "question_type": "json",
+        "question_title": "eigenKlas",
+        "question_content": "Er wordt wel eens gesproken over het bestaan van verschillende sociale klassen en groepen. Als u zichzelf tot een bepaalde sociale klasse zou moeten rekenen, tot welke klasse zou u zich dan rekenen?",
+        "question_answer_options": [
+            {"id": 1, "value": "De hogere klasse"},
+            {"id": 2, "value": "De hogere middenklasse"},
+            {"id": 3, "value": "De middenklasse"},
+            {"id": 4, "value": "De hogere arbeidersklasse"},
+            {"id": 5, "value": "De arbeidersklasse"}
+        ],
+        "question_options": {
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
+        }
+    },
+    {
+        "question_id": 41,
+        "order": 24,
+        "form_type": "select_multiple",
+        "question_type": "json",
+        "question_title": "Klas vriend 1",
+        "question_content": "Tot zover u weet, tot welke klasse zou u deze personen rekenen? ",
+        "question_answer_options": [
+            {"id": 1, "value": "De hogere klasse"},
+            {"id": 2, "value": "De hogere middenklasse"},
+            {"id": 3, "value": "De middenklasse"},
+            {"id": 4, "value": "De hogere arbeidersklasse"},
+            {"id": 5, "value": "De arbeidersklasse"}
+        ],
+        "question_options": {
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?",
+            "error_one_text": "U hebt slechts één persoon geselecteerd; u kunt zoveel mensen selecteren als u wilt. Weet u zeker dat u door wilt gaan?"
+        }
+    },
+    {
+        "question_id": 42,
+        "order": 25,
+        "form_type": "select",
+        "question_type": "json",
+        "question_title": "eigenInequal",
+        "question_content": "Veel mensen in Nederland maken zich zorgen over de toenemende ongelijkheid in onze maatschappij. In hoeverre denkt u dat immigratie een oorzaak is voor de toenemende ongelijkheid?",
+        "question_answer_options": [
+            {"id": 1, "value": "Immigratie is de hoofdoorzaak"},
+            {"id": 2, "value": "Immigratie is een belangrijke oorzaak"},
+            {"id": 3, "value": "Immigratie is een oorzaak naast vele andere"},
+            {"id": 4, "value": "Immigratie is geen belangrijke oorzaak"},
+            {"id": 5, "value": "Immigratie is helemaal geen oorzaak"}
+        ],
+        "question_options": {
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
+        }
+    },
+     {
+        "question_id": 43,
+        "order": 26,
+        "form_type": "select_students",
+        "question_type": "array",
+        "question_title": "vriendenInequal",
+        "question_content": "Voor zover u weet, welke van de volgende personen denken dat immigratie een belangrijke oorzaak is voor de toenemende ongelijkheid?",
+        "question_options": {
+            "extra_text": "U mag zo veel personen aanklikken als u wilt.",
+            "error_empty_text": "U heeft geen persoon aangeklikt, u mag zo veel personen aanklikken als u wilt. Weet u zeker dat u door wilt gaan?",
+            "error_one_text": "U hebt slechts één persoon geselecteerd; u kunt zoveel mensen selecteren als u wilt. Weet u zeker dat u door wilt gaan?"
+            }
+    },
+    {
+        "question_id": 12,
+        "order": 27,
+        "form_type": "select_for_subject",
+        "question_type": "json",
+        "question_title": "alter",
+        "question_content": "Wie van uw netwerk heeft regelmatig contact met de volgende persoon?",
+        "question_options": {
+            "extra_text": "U mag zo veel personen aanklikken als u wilt.",
+            "error_empty_text": "U heeft geen persoon aangeklikt, u mag zo veel personen aanklikken als u wilt. Weet u zeker dat u door wilt gaan?",
+            "subjects_source": "migratory_background",
+            "answers_order": "migratory_background_first"
+        }
+    },
+    {
+        "question_id": 45,
+        "order": 28,
+        "form_type": "select_multiple",
+        "question_type": "json",
+        "question_title": "hecht",
+        "question_content": "Hoe hecht is uw band met volgende persoon?",
+        "question_answer_options": [
+            {"id": 1, "value": "Heel erg hecht"},
+            {"id": 2, "value": "Erg hecht"},
+            {"id": 3, "value": "Redelijk hecht"},
+            {"id": 4, "value": "Niet zo hecht"},
+            {"id": 5, "value": "Helemaal niet hecht"}
+        ],
+        "question_options": {
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?",
+            "error_one_text": "U hebt slechts één persoon geselecteerd; u kunt zoveel mensen selecteren als u wilt. Weet u zeker dat u door wilt gaan?"
+        }
+    },
+    
+    {
+        "question_id": 16,
+        "order": 29,
+        "form_type": "select",
+        "question_type": "int",
+        "question_title": "plezierig",
+        "question_content": "Dit was de laatste vraag over uw vrienden en kennissen. <br><br> Hoe plezierig vond u het om de vragen over uw vrienden en kennissen in te vullen?",
+        "question_answer_options": [
+            {"id": 1, "value": "Heel erg plezierig"},
+            {"id": 2, "value": "Erg plezierig"},
+            {"id": 3, "value": "Redelijk plezierig"},
+            {"id": 4, "value": "Een beetje plezierig"},
+            {"id": 5, "value": "Helemaal niet plezierig"}
+        ],
+        "question_options": {
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
+        }
+    },
+    {
+        "question_id": 17,
+        "order": 30,
+        "form_type": "select",
+        "question_type": "int",
+        "question_title": "interessant",
+        "question_content": "Hoe interessant vond u de vragen over uw vrienden en kennissen?",
+        "question_answer_options": [
+            {"id": 1, "value": "Heel erg interessant"},
+            {"id": 2, "value": "Erg interessant"},
+            {"id": 3, "value": "Redelijk interessant"},
+            {"id": 4, "value": "Een beetje interessant"},
+            {"id": 5, "value": "Helemaal niet interessant"}
+        ],
+        
+        "question_options": {
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
         }
     },
     {
         "question_id": 18,
-        "order": 29,
-        "form_type": "select_multiple",
-        "question_type": "json",
-        "question_title": "Immigratie houding - vrienden",
-        "question_content": "Hoe denk je dat de volgende klasgenoot deze vraag zou beantwoorden?  <br> <br> Er komen te veel immigranten naar Nederland ",
+        "order": 31,
+        "form_type": "select",
+        "question_type": "int",
+        "question_title": "opnieuw",
+        "question_content": "Hoe waarschijnlijk is het dat u opnieuw aan een soortgelijke studie over uw vrienden en kennissen zou deelnemen?",
         "question_answer_options": [
-            {"id": 1, "value": "Helemaal mee oneens"},
-            {"id": 2, "value": "Mee oneens"},
-            {"id": 3, "value": "Niet mee oneens, niet mee eens "},
-            {"id": 4, "value": "Mee eens "},
-            {"id": 5, "value": "Helemaal mee eens"}
+            {"id": 1, "value": "Heel erg waarschijnlijk"},
+            {"id": 2, "value": "Erg waarschijnlijk "},
+            {"id": 3, "value": "Redelijk waarschijnlijk "},
+            {"id": 4, "value": "Een beetje waarschijnlijk "},
+            {"id": 5, "value": "Helemaal niet waarschijnlijk "}
         ],
         "question_options": {
-            "error_text": "Je hebt geen vrienden opgeven!",
-            "extra_text": "Je mag zo veel klasgenoten aanklikken als je wil.",
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?",
-            "error_one_text": "Je hebt maar één klasgenoot aangeklikt, je mag zo veel klasgenoten aanklikken als je wil. Weet je zeker dat je door wil gaan?"
-        },
-        "default_disable_next": false
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
+        }
+    },
+    {
+        "question_id": 47,
+        "order": 32,
+        "form_type": "display",
+        "question_type": "text",
+        "question_title": "Info",
+        "question_content": "Nu volgt het laatste gedeelde van deze vragenlijst. ",
+        "question_options": {
+            "extra_text": ""
+        }
+    },
+    {
+        "question_id": 19,
+        "order": 33,
+        "form_type": "select",
+        "question_type": "int",
+        "question_title": "ISPP inkom",
+        "question_content": "In hoeverre bent u het eens of oneens met de volgende stellingen? <br><br>De inkomensverschillen in Nederland zijn te groot.",
+        "question_answer_options": [
+            {"id": 1, "value": "Helemaal mee eens"},
+            {"id": 2, "value": "Mee eens"},
+            {"id": 3, "value": "Niet eens, niet oneens "},
+            {"id": 4, "value": "Niet mee eens"},
+            {"id": 5, "value": "Helemaal niet mee eens"}
+        ],
+        "question_options": {
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
+        }
+    },
+    {
+        "question_id": 20,
+        "order": 34,
+        "form_type": "select",
+        "question_type": "int",
+        "question_title": "ISPP vermogen",
+        "question_content": "De vermogensverschillen in Nederland zijn te groot.",
+        "question_answer_options": [
+            {"id": 1, "value": "Helemaal mee eens"},
+            {"id": 2, "value": "Mee eens"},
+            {"id": 3, "value": "Niet eens, niet oneens "},
+            {"id": 4, "value": "Niet mee eens"},
+            {"id": 5, "value": "Helemaal niet mee eens"}
+        ],
+        "question_options": {
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
+        }
+    },
+    {
+        "question_id": 21,
+        "order": 35,
+        "form_type": "select",
+        "question_type": "int",
+        "question_title": "ISPP redi",
+        "question_content": "Het is een taak van de overheid om de verschillen tussen de hoge en de lage inkomens te verkleinen.",
+        "question_answer_options": [
+            {"id": 1, "value": "Helemaal mee eens"},
+            {"id": 2, "value": "Mee eens"},
+            {"id": 3, "value": "Niet eens, niet oneens "},
+            {"id": 4, "value": "Niet mee eens"},
+            {"id": 5, "value": "Helemaal niet mee eens"}
+        ],
+        "question_options": {
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
+        }
+    },
+    {
+        "question_id": 22,
+        "order": 36,
+        "form_type": "select",
+        "question_type": "int",
+        "question_title": "ESS redi",
+        "question_content": "De overheid zou maatregelen moeten nemen om vermogensverschillen te verkleinen.",
+        "question_answer_options": [
+            {"id": 1, "value": "Helemaal mee eens"},
+            {"id": 2, "value": "Mee eens"},
+            {"id": 3, "value": "Niet eens, niet oneens "},
+            {"id": 4, "value": "Niet mee eens"},
+            {"id": 5, "value": "Helemaal niet mee eens"}
+        ],
+        "question_options": {
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
+        }
+    },
+    {
+        "question_id": 23,
+        "order": 37,
+        "form_type": "select",
+        "question_type": "int",
+        "question_title": "anti immigratie",
+        "question_content": "Er komen te veel immigranten naar Nederland.",
+        "question_answer_options": [
+            {"id": 1, "value": "Helemaal mee eens"},
+            {"id": 2, "value": "Mee eens"},
+            {"id": 3, "value": "Niet eens, niet oneens "},
+            {"id": 4, "value": "Niet mee eens"},
+            {"id": 5, "value": "Helemaal niet mee eens"}
+        ],
+        "question_options": {
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
+        }
+    },
+    {
+        "question_id": 24,
+        "order": 38,
+        "form_type": "select",
+        "question_type": "int",
+        "question_title": "grenzen",
+        "question_content": "We moeten de Nederlandse grenzen voor nieuwe immigranten sluiten.",
+        "question_answer_options": [
+            {"id": 1, "value": "Helemaal mee eens"},
+            {"id": 2, "value": "Mee eens"},
+            {"id": 3, "value": "Niet eens, niet oneens "},
+            {"id": 4, "value": "Niet mee eens"},
+            {"id": 5, "value": "Helemaal niet mee eens"}
+        ],
+        "question_options": {
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
+        }
+    },
+    {
+        "question_id": 25,
+        "order": 39,
+        "form_type": "select",
+        "question_type": "int",
+        "question_title": "minderen",
+        "question_content": "Er moet meer worden gedaan om de immigratie naar Nederland te verminderen.",
+        "question_answer_options": [
+            {"id": 1, "value": "Helemaal mee eens"},
+            {"id": 2, "value": "Mee eens"},
+            {"id": 3, "value": "Niet eens, niet oneens "},
+            {"id": 4, "value": "Niet mee eens"},
+            {"id": 5, "value": "Helemaal niet mee eens"}
+        ],
+        "question_options": {
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
+        }
+    },
+    {
+        "question_id": 26,
+        "order": 40,
+        "form_type": "select",
+        "question_type": "int",
+        "question_title": "attNL",
+        "question_content": "Hoe positief of negatief zijn uw gevoelens tegenover verschillende groepen in Nederland? Kies een nummer tussen de 0 (heel negatief) en 10 (heel positief)<br><br>Hoe is uw gevoel over <strong>Nederlanders</strong> in het algemeen?",
+        "question_answer_options": [
+            {"id": 1, "value": "0 (heel negatief)"},
+            {"id": 2, "value": "1"},
+            {"id": 3, "value": "2"},
+            {"id": 4, "value": "3"},
+            {"id": 5, "value": "4"},
+            {"id": 6, "value": "5 (neutraal)"},
+            {"id": 7, "value": "6"},
+            {"id": 8, "value": "7"},
+            {"id": 9, "value": "8"},
+            {"id": 10, "value": "9"},
+            {"id": 11, "value": "10 (heel positief)"}
+        ],
+        "question_options": {
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
+        }
+    },
+    {
+        "question_id": 27,
+        "order": 41,
+        "form_type": "select",
+        "question_type": "int",
+        "question_title": "attTurk",
+        "question_content": "Hoe is uw gevoel over <strong>Turken</strong> in Nederland?",
+        "question_answer_options": [
+            {"id": 1, "value": "0 (heel negatief)"},
+            {"id": 2, "value": "1"},
+            {"id": 3, "value": "2"},
+            {"id": 4, "value": "3"},
+            {"id": 5, "value": "4"},
+            {"id": 6, "value": "5 (neutraal)"},
+            {"id": 7, "value": "6"},
+            {"id": 8, "value": "7"},
+            {"id": 9, "value": "8"},
+            {"id": 10, "value": "9"},
+            {"id": 11, "value": "10 (heel positief)"}
+        ],
+        "question_options": {
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
+        }
+    },
+    {
+        "question_id": 28,
+        "order": 42,
+        "form_type": "select",
+        "question_type": "int",
+        "question_title": "attMarok",
+        "question_content": "Hoe is uw gevoel over <strong>Marokkanen</strong> in Nederland?",
+        "question_answer_options": [
+            {"id": 1, "value": "0 (heel negatief)"},
+            {"id": 2, "value": "1"},
+            {"id": 3, "value": "2"},
+            {"id": 4, "value": "3"},
+            {"id": 5, "value": "4"},
+            {"id": 6, "value": "5 (neutraal)"},
+            {"id": 7, "value": "6"},
+            {"id": 8, "value": "7"},
+            {"id": 9, "value": "8"},
+            {"id": 10, "value": "9"},
+            {"id": 11, "value": "10 (heel positief)"}
+        ],
+        "question_options": {
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
+        }
+    },
+    {
+        "question_id": 29,
+        "order": 43,
+        "form_type": "select",
+        "question_type": "int",
+        "question_title": "attSuri",
+        "question_content": "Hoe is uw gevoel over <strong>Surinamers</strong> in Nederland?",
+        "question_answer_options": [
+            {"id": 1, "value": "0 (heel negatief)"},
+            {"id": 2, "value": "1"},
+            {"id": 3, "value": "2"},
+            {"id": 4, "value": "3"},
+            {"id": 5, "value": "4"},
+            {"id": 6, "value": "5 (neutraal)"},
+            {"id": 7, "value": "6"},
+            {"id": 8, "value": "7"},
+            {"id": 9, "value": "8"},
+            {"id": 10, "value": "9"},
+            {"id": 11, "value": "10 (heel positief)"}
+        ],
+        "question_options": {
+            "error_empty_text": "U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
+        }
     },
     {
         "question_id": 30,
-        "order": 30,
+        "order": 44,
         "form_type": "select",
         "question_type": "int",
-        "question_title": "Moeilijk",
-        "question_content": "Is het voor jou moeilijk of makkelijk om in te schatten hoe je klasgenoten over immigratie denken? ",
+        "question_title": "attMig",
+        "question_content": "Hoe is uw gevoel over <strong>mensen met een migratieachtergrond</strong> in het algemeen?",
         "question_answer_options": [
-            {"id": 1, "value": "Heel moeilijk"},
-            {"id": 2, "value": "Moeilijk"},
-            {"id": 3, "value": "Niet moeilijk, maar ook niet makkelijk"},
-            {"id": 4, "value": "Makkelijk"},
-            {"id": 5, "value": "Heel makkelijk"}
+            {"id": 1, "value": "0 (heel negatief)"},
+            {"id": 2, "value": "1"},
+            {"id": 3, "value": "2"},
+            {"id": 4, "value": "3"},
+            {"id": 5, "value": "4"},
+            {"id": 6, "value": "5 (neutraal)"},
+            {"id": 7, "value": "6"},
+            {"id": 8, "value": "7"},
+            {"id": 9, "value": "8"},
+            {"id": 10, "value": "9"},
+            {"id": 11, "value": "10 (heel positief)"}
         ],
         "question_options": {
-            "error_empty_text": "Je hebt geen antwoord aangeklikt. Weet je zeker dat je door wil gaan?"
-        },
-        "default_disable_next": false
+            "error_empty_text":"U heeft geen antwoord aangeklikt. Weet u zeker dat u door wilt gaan?"
+        }
+    },
+    {
+        "question_id": 44,
+        "order": 34,
+        "enabled": false,
+        "form_type": "select_students",
+        "question_type": "array",
+        "question_title": "Outfriends",
+        "question_content": "Wie van deze personen is ouder dan jij?",
+        "question_options": {
+            "extra_text": "Je mag zo veel namen aanklikken als je wil.",
+            "error_empty_text": "U heeft geen persoon aangeklikt, u mag zo veel personen aanklikken als u wilt. Weet u zeker dat u door wilt gaan?",
+            "error_one_text": "U heeft maar één klasgenoot aangeklikt, u mag zo veel klasgenoten aanklikken als u wilt. Weet u zeker dat u door wilt gaan?"
+        }
+    },
+    {
+        "question_id": 46,
+        "order": 37,
+        "enabled": false,
+        "form_type": "select_students",
+        "question_type": "array",
+        "question_title": "Eigen vrienden - dislike",
+        "question_content": "Wie van deze personen behoort tot de lagere sociale klasse in Nederland?",
+        "question_options": {
+            "extra_text": "Je mag zo veel namen aanklikken als je wil.",
+            "error_empty_text": "U heeft geen klasgenoot aangeklikt, u mag zo veel klasgenoten aanklikken als u wilt. Weet u zeker dat u door wilt gaan?",
+            "error_one_text": "U heeft maar één klasgenoot aangeklikt, u mag zo veel klasgenoten aanklikken als u wilt. Weet u zeker dat u door wilt gaan?"
+        }
+    },
+    {
+        "question_id": 48,
+        "order": 33,
+        "enabled": false,
+        "form_type": "select_students",
+        "question_type": "array",
+        "question_title": "Migratie achtergrond klasgenoten",
+        "question_content": "Wie van deze personen heeft een migratieachtergrond? (D.w.z. ze of hun ouders zijn niet in Nederland geboren)",
+        "question_options": {
+            "extra_text": "U mag zo veel namen aanklikken als u wilt.",
+            "error_text": "U heeft geen vrienden opgeven!",
+            "error_empty_text": "U heeft geen klasgenoot aangeklikt, u mag zo veel klasgenoten aanklikken als u wilt. Weet u zeker dat u door wilt gaan?",
+            "error_one_text": "U heeft maar één klasgenoot aangeklikt, u mag zo veel klasgenoten aanklikken als u wilt. Weet u zeker dat u door wilt gaan?"
+        }
+    },
+    
+    
+    
+    {
+        "question_id": 32,
+        "order": 45,
+        "form_type": "text",
+        "question_type": "string",
+        "question_title": "Comments",
+        "question_content": "Dit is het einde van de vragenlijst. Hartelijk bedankt voor uw deelname! <br><br>Heeft u nog opmerkingen over de vragenlijst?",
+        "question_options": {
+            "validation_max": 300
+        }
     },
     {
         "question_id": 31,
-        "order": 31,
-        "form_type": "display",
+        "order": 46,
         "question_type": "text",
         "question_title": "Einde",
-        "question_content": "Dit waren alle vragen over jouw klasgenoten. Hierna volgt het laatste gedeelte van de vragenlijst. ",
+        "question_content": "De vragenlijst is voltooid",
         "question_options": {
-            "extra_text": "Dit is het einde van de vragenlijst. Hartelijk bedankt voor je deelname!"
+            "extra_text": "Dit is het einde van de vragenlijst. Hartelijk bedankt voor je deelname!",
+            "validation_max": 300
+        }
+    },
+    {
+        "question_id": 57,
+        "order":32,
+        "enabled": false,
+        "form_type": "display",
+        "question_type": "text",
+        "question_title": "Niet geschikt",
+        "question_content": "Beste deelnemer, <br><br> U heeft aangegeven dat u zelf of (een van) uw ouders niet in Nederland geboren zijn. Bedankt voor u interesse, maar u valt helaas niet binnen de doelgroep van dit onderzoek. <br><br> Voor vragen of klachten over dit onderzoek kunt u contact opnemen met de hoofdonderzoeker van dit project: T. Stark (t.h.stark@uu.nl). <br><br> We willen u hartelijk danken voor uw deelname aan ons onderzoek!",
+        "question_options": {
+            "extra_text": "Hartelijk dank voor uw tijd."
         }
     }
 ]
